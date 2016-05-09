@@ -1,4 +1,4 @@
 Debut is being rebuilt from the ground up, we are consolidating the design here.
 
-- [Event System](https://github.com/hackersatcambridge/debut/wiki/Event-System)
+- [Action and ActionScheduler](https://github.com/hackersatcambridge/debut/wiki/Action-and-ActionQueue)
 - DOM Interface (what is exposed)
