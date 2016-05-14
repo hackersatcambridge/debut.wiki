@@ -34,7 +34,9 @@ presentation
 
 From inspection, it may seem that the animation functions `step`, `and`, and `then` accept a CSS selector as a string, an animation name and an optional set of parameters. In reality the signature is
 
-```js presentation.step([animatee, ]animator[, options])```
+```js
+presentation.step([animatee, ]animator[, options])
+```
 
 **Question:** Would it make sense to swap `animatee` and `animator` as `animator` is the only required argument?
 
