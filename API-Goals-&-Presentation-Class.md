@@ -40,11 +40,15 @@ From inspection, it may seem that the animation functions `step`, `and`, and `th
 
 The animatee is what is being animated (an object), the animator is an Action performing that and the options is an arbitrary object.
 
-In the case where animatee is a string, it is resolved to a set of HTML elements using `document.querySelectorAll`. If it is an object, it is passed as is.
+In the case where animatee is a string, it is resolved to a set of HTML elements using `document.querySelectorAll`. If it is an object, it is passed as is. If it is an array, or is array-like, it is split into multiple, identical calls to `step` so each object is actioned on individually.
 
-_To be continued_
+If the animator is a string, it will be resolved under `debut.actions`. If it is an Action object, it will be used as-is. If it is a function, an Action object will be wrapped around it.
+
+Essentially, animatee eventually resolves to an arbitrary object, and animator eventually resolves to an Action object.
 
 ## Lists and Other Repeated Items
+
+It is common to want to animate a bunch of things in series with the same animation, either with `step`, `then` or `and`. 
 
 ## DOM Hooks
 
